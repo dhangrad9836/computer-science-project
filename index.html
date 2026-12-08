@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEQ//LAB — MRI-inspired computer science walkthroughs</title>
+  <meta name="description" content="Guided computer science projects built around real MRI department work: DICOM sorting, protocol maths, k-space, SQL exam logs, Django scheduling and more. Beginner to expert.">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        SEQ//LAB
+      </a>
+      <nav class="topnav" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#how">How it works</a>
+        <span class="progress-pill" title="Steps completed in this browser">
+          <strong id="global-done">0</strong> / <span id="global-total">0</span> steps
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">MRI-inspired walkthroughs</div>
+        <h1>Build the software <span class="grad">behind the scanner.</span></h1>
+        <p class="hero-sub">
+          Nine guided projects drawn from a real MRI department — sorting DICOM series, calculating scan time,
+          filtering k-space, logging exams, scheduling a scanner. Each project is broken into steps: read the goal,
+          write the code, run the checkpoint. Python, SQL and Django, from first script to full app.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="project.html?id=dicom-sorter">
+            Start at the beginning
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn ghost" href="#projects">See the roadmap</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-num" id="stat-projects">9</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Levels</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" id="stat-steps">0</div>
+            <div class="stat-label">Guided steps</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">0</div>
+            <div class="stat-label">Build steps</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Project roadmap</h2>
+            <p>Ordered by difficulty. Finish one, move down the list.</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="chips" id="level-chips" role="group" aria-label="Filter by level"></div>
+          <div class="search">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.4" stroke="currentColor" stroke-width="1.5"/><path d="m10.5 10.5 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <label class="sr-only" for="q">Search projects</label>
+            <input id="q" type="search" placeholder="Search topics, tools, titles…" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="grid" id="grid" aria-live="polite">
+          <div class="empty">Loading project data…</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>How a walkthrough works</h2>
+            <p>No videos, no copy-paste marathons. One step at a time.</p>
+          </div>
+        </div>
+        <div class="how-grid">
+          <div class="how">
+            <div class="num">01</div>
+            <h3>Read the goal</h3>
+            <p>Every step opens with what you are about to build and the concepts it uses, in the context of an actual MRI workflow.</p>
+          </div>
+          <div class="how">
+            <div class="num">02</div>
+            <h3>Write the code</h3>
+            <p>Small, cumulative snippets in the order you would really write them. Type them into your own editor rather than copying.</p>
+          </div>
+          <div class="how">
+            <div class="num">03</div>
+            <h3>Run the checkpoint</h3>
+            <p>Each step ends with something to verify — an output, a folder layout, a failing test that should now pass.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>SEQ//LAB · built for MRI technologists learning CS</span>
+      <span class="spacer"></span>
+      <span>Progress is stored in this browser only</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/data-beginner.js"></script>
+  <script src="assets/js/data-intermediate.js"></script>
+  <script src="assets/js/data-advanced.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
